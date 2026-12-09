@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ModName>MeatGrinder</ModName>
+    <ModMain>MeatGrinder.MeatGrinderMod</ModMain>
+    <ModType>mod</ModType>
+    <Version>1.2.3</Version>
+    <Authors>PGG</Authors>
+    <AutoInstallMod>false</AutoInstallMod>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="DeadCellsCoreModding.MDK" Version="1.0.1" />
+    <Compile Remove="tests/**/*.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+{
+  "name": "MeatGrinder",
+  "version": "1.2.3",
+  "type": "mod",
+  "tags": [],
+  "dccmversion": "35.16.3",
+  "assemblies": ["MeatGrinder.dll"],
+  "main": "MeatGrinder.MeatGrinderMod",
+  "dependencies": []
+}
